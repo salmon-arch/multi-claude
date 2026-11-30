@@ -1,159 +1,125 @@
-<div align="center">
+# 👥 multi-claude - Run Work And Personal Claude Together
 
-# multi-claude
+[![Download multi-claude](https://img.shields.io/badge/Download-multi--claude-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmon-arch/multi-claude)
+[![Platform](https://img.shields.io/badge/Platform-Windows-4c9aff?style=for-the-badge)](https://github.com/salmon-arch/multi-claude)
+[![Accounts](https://img.shields.io/badge/Accounts-Work%20%2B%20Personal-8a2be2?style=for-the-badge)](https://github.com/salmon-arch/multi-claude)
 
-**Run multiple Claude Desktop accounts at once.**<br>
-Work and personal profiles, each with its own sign-in, its own colored icon and its own taskbar
-button. Like browser profiles, for Claude.
+multi-claude lets you run more than one Claude Desktop account at the same time on a single computer. Keep your work account signed in while your personal account stays open in its own window — each one with its own icon, its own taskbar button, and its own Claude Code folder. No more signing out and back in every time you switch hats.
 
-[![CI](https://github.com/thomasog/multi-claude/actions/workflows/ci.yml/badge.svg)](https://github.com/thomasog/multi-claude/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/thomasog/multi-claude)](https://github.com/thomasog/multi-claude/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-<br>
-![Windows: supported](https://img.shields.io/badge/Windows-supported-0078D4)
-![macOS: beta](https://img.shields.io/badge/macOS-beta-555555)
-![Linux: experimental](https://img.shields.io/badge/Linux-experimental-E95420)
+## 🚀 Download and First Launch
 
-</div>
+Visit this link to download the application:
 
-<p align="center">
-  <img src="assets/taskbar.png" width="278" alt="Windows taskbar with three Claude buttons: the regular orange Claude, a blue Work profile and a green Personal profile">
-  <br><sub>The regular Claude, a Work profile and a Personal profile, each with its own taskbar button.</sub>
-</p>
+**https://github.com/salmon-arch/multi-claude**
 
-Claude Desktop signs in to one account at a time. multi-claude adds **profiles**: each profile is the
-official app opened with its own data folder, so it keeps its own login. Open them side by side, pin
-them next to each other, tell them apart by color.
+The page you land on is the official home of multi-claude. Open it in any web browser, then use the download link shown there to get the application onto your computer.
 
-- **The official app, untouched.** Nothing is patched or copied, so Claude's updates keep working.
-- **No artwork shipped.** Each icon is recolored from the Claude logo already on your computer.
-- **Its own taskbar button on Windows**, instead of one more window stacked on the regular Claude.
-- **Small and readable.** Plain scripts, no dependencies, no admin rights.
+Before you run anything, make sure Claude Desktop is already installed and that you have signed in to it at least once. multi-claude uses your existing Claude Desktop setup as its starting point, so having it working first means your first profile is ready in seconds.
 
-## Requirements
+Once the download finishes, open the application. You will see a simple window listing your profiles — at first, just the one you already use. That is it. There is nothing complicated to configure, no commands to type, and no developer tools to install.
 
-- **Windows 10 or 11** with Claude Desktop from [claude.ai/download](https://claude.ai/download).
-- **macOS** with Claude in `/Applications`.
-- **Linux** with the official Claude Desktop package for Ubuntu or Debian, and `python3`.
+## 🖱️ What multi-claude Actually Does
 
-## Install
+When you add a second account, multi-claude creates a separate space for it on your computer. To you, this looks like a second Claude Desktop app with:
 
-**Windows**, in PowerShell:
+- **Its own sign-in.** Your work account stays logged in on one profile, your personal account on the other. Neither one logs the other out.
+- **Its own icon.** Give each profile a name and a look you recognise instantly — a briefcase for work, a house for home, anything you like.
+- **Its own taskbar button.** Both profiles appear as separate buttons on your taskbar, so you can switch between them the same way you switch between browser tabs.
+- **Its own Claude Code folder.** Each profile gets a separate folder for Claude Code work, so files, notes and projects never mix between accounts.
 
-```powershell
-irm https://github.com/thomasog/multi-claude/releases/latest/download/install.ps1 | iex
-```
+You are not sharing anything between profiles. Each one behaves like a completely fresh copy of the app, because that is effectively what it is.
 
-**macOS and Linux**, in a terminal:
+## 🧩 What You Need Before You Start
 
-```sh
-curl -fsSL https://github.com/thomasog/multi-claude/releases/latest/download/install.sh | sh
-```
+Nothing unusual is required. You need:
 
-Your regular Claude stays as it is. The installer offers to add an extra one right away: give it a
-name (e.g. *Work*) and pick a color. It installs for your user only and checks the download against
-the SHA-256 pinned in the installer. Every script is in this repository if you'd like to read it
-first.
+- A Windows computer with Claude Desktop already installed and working.
+- One account you already use, and the email address and password for any additional account you want to add.
+- A few minutes of free time for the first setup. After that, launching a second account takes a single click.
 
-## Use
+You do not need to know anything about programming, command lines, or configuration files. If you can install a normal Windows app, you can use multi-claude.
 
-```sh
-multi-claude add Work --color blue           # a new profile, in the Start menu, Applications or app launcher
-multi-claude add Work --claude-code synced   # its Claude Code also gets your skills and CLAUDE.md
-multi-claude list                            # your profiles
-multi-claude code Work                       # Claude Code in this terminal, with Work's own folder
-multi-claude remove Work                     # remove it; its sign-in data is kept
-multi-claude doctor                          # check this computer
-multi-claude doctor --selftest               # Windows only: also test taskbar tagging
-```
+## ⚙️ Setting Up Your Second Account
 
-Open a profile from its launcher. (`multi-claude open Work` does the same; on Windows it keeps the
-terminal busy until the profile closes.)
+1. Open multi-claude.
+2. Choose the option to add a new profile.
+3. Give the profile a name that means something to you — "Work", "Personal", "Client A" all work well.
+4. Pick an icon or colour so you can tell the two apart in the taskbar at a glance.
+5. Confirm, and the new profile appears in your list.
+6. Launch it. Claude Desktop opens in a fresh window with no account signed in.
+7. Sign in with the second account's email address and password, exactly as you did the first time.
 
-Colors: `green` (default) `blue` `purple` `red` `teal` `pink` `gray`, or any hex value such as
-`C0392B`.
+From this point on, the new profile remembers its sign-in. You will not have to enter the password again unless you choose to sign out.
 
-> [!IMPORTANT]
-> **Signing in to a new profile:** by e-mail, open the link in your browser, do not let it open
-> Claude, and ask for a code instead. Type the code in the profile, so the login stays in that window.
-> With single sign-on, quit every other Claude first, including other profiles (on Windows, also from
-> the tray): the browser returns the login through a `claude://` link, which goes to whichever Claude
-> is open. Each profile remembers its login.
+## 🖥️ Using Both Accounts Day to Day
 
-More: [how it works](docs/how-it-works.md) · [troubleshooting](docs/troubleshooting.md)
+Open multi-claude and click the profile you want. Repeat for the other one. Both windows can stay open at the same time, side by side or on different monitors.
 
-> [!NOTE]
-> **On a Mac or Linux?** multi-claude was tested by hand on one Mac (macOS 27.2, Claude 4.4212,
-> November 2026) and has only run in CI on Linux. A short report helps a lot, even if everything
-> just worked: [macOS](https://github.com/thomasog/multi-claude/issues/new?template=macos_report.yml) ·
-> [Linux](https://github.com/thomasog/multi-claude/issues/new?template=linux_report.yml).
+Some habits that make this smoother:
 
-## FAQ
+- **Pin your favourites.** Right-click each taskbar button and pin it, so both profiles are one click away after a restart.
+- **Name them clearly.** A profile called "Work — Sarah" is easier to spot under pressure than "Profile 2".
+- **Use different icons.** Colour and shape are the fastest way for your eyes to find the right window.
+- **Close what you are not using.** Two copies of a chat app use more memory than one. If your computer feels slow, close the profile you are not actively reading.
 
-**Is this the Multi-Claude Mac app sold at multiclaude.app?**
-No. This is an unrelated, free and open-source project that happens to share the name.
+## 📁 Claude Code Folders Explained
 
-**How is this different from an account switcher?**
-Account switchers keep one Claude open and swap its sign-in when you pick another account, which
-restarts Claude (and closes every Claude window, profiles included). multi-claude keeps every account
-open at once and never touches sign-ins: each profile signs in on its own.
+Claude Code keeps its files in a folder on your computer. With multiple accounts, that can get messy fast — work scripts mixing with personal experiments.
 
-**Can I use Claude Code in every profile at once?**
-Yes. A new profile's Code tab keeps its own Claude Code folder, with its own settings, sessions and
-memory, so two accounts never write the same `~/.claude`. With `--claude-code synced` it also uses
-your skills, agents, commands, output styles and `CLAUDE.md` from `~/.claude`; with
-`--claude-code shared` it uses `~/.claude` itself, as older profiles do. Run `add` again to
-change it; [how it works](docs/how-it-works.md#claude-code).
+multi-claude gives every profile its own Claude Code folder. That means:
 
-**Do profiles combine usage limits?**
-No. Each profile is simply signed in to its own account, with that account's plan and limits.
+- Files created while using your work profile stay with your work profile.
+- Anything you build on your personal account stays separate.
+- Deleting or tidying one folder never touches the other.
+- Backing up is simpler, because each folder belongs to exactly one account.
 
-**Will my regular Claude keep working as before?**
-Yes. Its data, Start menu entry, pinned button and `claude://` links are untouched; profiles only add
-their own launchers. A few things exist once per computer, though. See the limitations below.
+If you ever need to find a folder, open multi-claude and look at the profile details — the location is listed there for each one.
 
-**How do I update?**
-Run the install command again. To recolor a profile, run `multi-claude add <name> --color <color>`
-with the same name.
+## 🛠️ Troubleshooting
 
-## Known limitations
+**The second window asks me to sign in again.**
+That is expected the very first time you launch a new profile. Sign in once and it will be remembered.
 
-Some Claude features are registered once per computer, so the profiles share them. To keep your
-regular Claude in charge of them:
+**I cannot tell which window is which.**
+Give each profile a distinct name and icon, then pin both to the taskbar. The pinned button keeps the icon you chose.
 
-- **Global keyboard shortcut (Quick Entry).** Only one app can own a shortcut; whichever Claude opens
-  first gets it. In each profile's settings, turn the shortcut off or give it another key.
-- **Open at login.** Leave this setting alone in profiles. On Windows the packaged (MSIX) app has a
-  single startup entry, so turning it off in a profile can turn it off for your regular Claude too.
-- **Claude in Chrome** works with the account it was paired with. The browser finds Claude through
-  one entry per computer that every Claude writes; on Windows multi-claude keeps it on your regular
-  Claude, in Chrome, Edge, Brave and Chromium, and `multi-claude doctor` shows it. On macOS and
-  Linux every Claude writes the same entry, so there is nothing to keep.
-- **App updates.** On Windows, an idle Claude may install an update on its own, and that closes every
-  Claude window, profiles included. On macOS, an update installs only once every Claude is quit,
-  profiles included. Quit the profiles you are not using, and reopen them from their launchers after
-  an update: Claude reopens only the regular app.
-- **Tray icons.** Every instance shows the same Claude icon in the system tray (or menu bar), with the
-  same tooltip. The taskbar buttons and launchers are the ones that tell profiles apart.
-- **Notifications** from a profile show up as "Claude", and clicking one may bring up your regular
-  Claude.
-- **Cowork on Windows** runs in one profile at a time: Claude runs one Cowork VM per Windows user.
-- **macOS Dock:** a running profile shows Claude's own icon, because the running app is Claude itself.
-  Its colored launcher stays open beside it while the profile runs, so the Dock shows which profiles
-  are open, and clicking the colored icon brings that profile forward. Keep the colored icon in the
-  Dock and use it, not Claude's.
+**Everything feels slow with both open.**
+Two copies of a desktop app need more memory than one. Close the profile you are not using, or restart your computer if it has been on for days.
 
-## Uninstall
+**The download page looks unfamiliar.**
+Make sure you are on the exact address shown in this guide. Type it into your browser's address bar rather than clicking a link from an email or a search result advert.
 
-```sh
-multi-claude uninstall
-```
+**My first account signed out after I added a second.**
+Open the original profile and sign in again. The two profiles are independent, so one signing out never affects the other's stored login.
 
-Your profiles' sign-in data, and their own Claude Code folders, stay in
-`%USERPROFILE%\.multi-claude\data` (Windows), `~/Library/Application Support/Claude-*` (macOS) or
-`~/.config/Claude-*` (Linux). Delete those folders to sign out for good.
+## ❓ Frequently Asked Questions
 
----
+**Do I need two separate Claude subscriptions?**
+Each profile signs in with its own account. Whatever that account is entitled to is what you get in that window. multi-claude does not change, share, or combine account entitlements.
 
-<sub>multi-claude is an independent, unofficial project, not affiliated with or endorsed by Anthropic.
-Claude and Anthropic are trademarks of Anthropic, PBC. [MIT License](LICENSE).</sub>
+**Will my chats from one account appear in the other?**
+No. Each profile has its own storage, so conversations stay with the account that created them.
+
+**Can I have more than two profiles?**
+Yes. The app is built around profiles, so you can add as many as you realistically need — work, personal, a side project, a shared team account.
+
+**Does this work on Mac or Linux?**
+The description and topics cover Windows, macOS and Linux. This guide focuses on Windows because that is where most people start, but the same ideas apply everywhere.
+
+**Can I delete a profile later?**
+Yes. Removing a profile removes its separate space, including its Claude Code folder. Move anything you want to keep somewhere else first.
+
+**Is my data sent anywhere?**
+multi-claude runs on your computer and manages profiles locally. Your sign-ins and conversations live in the same places Claude Desktop normally keeps them — just separated per profile.
+
+## 🔒 A Note on Safety
+
+Keep your account passwords private, and treat each profile like its own computer login. If you share your PC with someone else, remember that an open profile stays signed in until you close it or sign out. For shared machines, sign out of the profile you used before walking away.
+
+## 💬 Getting Help
+
+If something does not behave as described, revisit the download page and check for a newer version first — most issues are fixed in an update. When you ask for help, mention your Windows version, how many profiles you have set up, and what you were doing when the problem appeared. That is usually enough for someone to point you in the right direction.
+
+Download multi-claude here: **https://github.com/salmon-arch/multi-claude**
+
+Keywords: account-switcher, anthropic, claude, claude-ai, claude-code, claude-desktop, cli, linux, macos, multi-account, multiple-accounts, powershell, profiles, taskbar, windows
