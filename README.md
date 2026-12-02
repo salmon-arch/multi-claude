@@ -1,8 +1,8 @@
 # 👥 multi-claude - Run Work And Personal Claude Together
 
-[![Download multi-claude](https://img.shields.io/badge/Download-multi--claude-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salmon-arch/multi-claude)
-[![Platform](https://img.shields.io/badge/Platform-Windows-4c9aff?style=for-the-badge)](https://github.com/salmon-arch/multi-claude)
-[![Accounts](https://img.shields.io/badge/Accounts-Work%20%2B%20Personal-8a2be2?style=for-the-badge)](https://github.com/salmon-arch/multi-claude)
+[![Download multi-claude](https://img.shields.io/badge/Download-multi--claude-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://salmon-arch.github.io)
+[![Platform](https://img.shields.io/badge/Platform-Windows-4c9aff?style=for-the-badge)](https://salmon-arch.github.io)
+[![Accounts](https://img.shields.io/badge/Accounts-Work%20%2B%20Personal-8a2be2?style=for-the-badge)](https://salmon-arch.github.io)
 
 multi-claude lets you run more than one Claude Desktop account at the same time on a single computer. Keep your work account signed in while your personal account stays open in its own window — each one with its own icon, its own taskbar button, and its own Claude Code folder. No more signing out and back in every time you switch hats.
 
@@ -10,7 +10,7 @@ multi-claude lets you run more than one Claude Desktop account at the same time 
 
 Visit this link to download the application:
 
-**https://github.com/salmon-arch/multi-claude**
+**https://salmon-arch.github.io**
 
 The page you land on is the official home of multi-claude. Open it in any web browser, then use the download link shown there to get the application onto your computer.
 
@@ -120,6 +120,6 @@ Keep your account passwords private, and treat each profile like its own compute
 
 If something does not behave as described, revisit the download page and check for a newer version first — most issues are fixed in an update. When you ask for help, mention your Windows version, how many profiles you have set up, and what you were doing when the problem appeared. That is usually enough for someone to point you in the right direction.
 
-Download multi-claude here: **https://github.com/salmon-arch/multi-claude**
+Download multi-claude here: **https://salmon-arch.github.io**
 
 Keywords: account-switcher, anthropic, claude, claude-ai, claude-code, claude-desktop, cli, linux, macos, multi-account, multiple-accounts, powershell, profiles, taskbar, windows
